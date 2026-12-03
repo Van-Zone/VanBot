@@ -14,8 +14,8 @@
 | --- | --- | --- |
 | **VanBot** | 本仓库。总体说明、市场清单、问题分流 | — |
 | [VanBot.Core](https://github.com/Van-Zone/VanBot.Core) | 框架内核：事件流水线、能力体系、插件与适配器管理、网页控制台、Windows 桌面端 | 可用 |
-| [VanBot.Adapter](https://github.com/Van-Zone/VanBot.Adapter) | 公开协议适配器 | 迁移中，当前随 Core 分发 |
-| [VanBot.Plugin](https://github.com/Van-Zone/VanBot.Plugin) | 官方插件 | 迁移中，当前只有示例 |
+| [VanBot.Adapter](https://github.com/Van-Zone/VanBot.Adapter) | 公开协议适配器，11 个平台 | 可用 |
+| [VanBot.Plugin](https://github.com/Van-Zone/VanBot.Plugin) | 官方插件 | 占位，示例仍在 Core |
 | [mc-host](https://github.com/Van-Zone/mc-host) | 萌尘（mc）DLL 插件宿主，独立进程，可脱离本框架用 | 可用 |
 | [xlz-host](https://github.com/Van-Zone/xlz-host) | 小栗子（xlz）C# 插件宿主，独立进程，可脱离本框架用 | 可用 |
 | [txt-lexicon](https://github.com/Van-Zone/txt-lexicon) | 手机 txt 词库引擎，解析/执行/持久化 | 可用 |
