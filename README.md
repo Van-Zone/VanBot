@@ -8,7 +8,7 @@
 
 多平台机器人方案，Node.js 实现。业务代码只面对统一的事件、消息段和会话能力，各平台的协议差异由适配器承担。
 
-整个项目按职责拆成四个仓库：
+整个项目按职责拆成七个仓库：
 
 | 仓库 | 内容 | 状态 |
 | --- | --- | --- |
@@ -16,6 +16,11 @@
 | [VanBot.Core](https://github.com/Van-Zone/VanBot.Core) | 框架内核：事件流水线、能力体系、插件与适配器管理、网页控制台、Windows 桌面端 | 可用 |
 | [VanBot.Adapter](https://github.com/Van-Zone/VanBot.Adapter) | 公开协议适配器 | 迁移中，当前随 Core 分发 |
 | [VanBot.Plugin](https://github.com/Van-Zone/VanBot.Plugin) | 官方插件 | 迁移中，当前只有示例 |
+| [VanBot.Bridge.MC](https://github.com/Van-Zone/VanBot.Bridge.MC) | 萌尘（mcif）DLL 插件宿主 | 可用 |
+| [VanBot.Bridge.XLZ](https://github.com/Van-Zone/VanBot.Bridge.XLZ) | 小栗子（xlz）C# 插件宿主 | 可用 |
+| [VanBot.Lexicon](https://github.com/Van-Zone/VanBot.Lexicon) | 手机 txt 词库引擎 | 可用 |
+
+三个工具仓只提供适配层，运行时依赖的第三方插件与运行库要自备，各自的授权条件自行确认。
 
 ## 快速开始
 
@@ -57,6 +62,7 @@ powershell -ExecutionPolicy Bypass -File desktop-shell\build.ps1
 | 启动失败、插件加载、控制台、桌面端 | [VanBot.Core/issues](https://github.com/Van-Zone/VanBot.Core/issues) |
 | 某个平台连不上、消息收不到 | [VanBot.Adapter/issues](https://github.com/Van-Zone/VanBot.Adapter/issues) |
 | 插件行为、功能建议 | [VanBot.Plugin/issues](https://github.com/Van-Zone/VanBot.Plugin/issues) |
+| 萌尘 / 小栗子插件挂不上、词库跑不对 | 对应工具仓的 issues |
 | 文档、清单、仓库本身 | 本仓库 issues |
 
 提之前先看一遍日志：`app/data/logs/` 里的报错比“用不了”有用得多。
